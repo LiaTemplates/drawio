@@ -3,7 +3,7 @@ author:   André Dietrich
 
 email:    LiaScript@web.de
 
-version:  0.0.1
+version:  0.0.2
 
 language: en
 
@@ -331,7 +331,7 @@ LiaDrawio.source("@'1")
     send.lia("LIA: stop")
   })
   .catch((e) => {
-    send.lia(String(e.message || e), [], false)
+    send.lia(String(e.message || e), false)
     send.lia("LIA: stop")
   })
 "LIA: wait"
@@ -370,7 +370,7 @@ LiaDrawio.terminal(xml, console)
 LiaDrawio.editor("@0", "@'1")
   .then(() => send.lia("LIA: stop"))
   .catch((e) => {
-    send.lia(String(e.message || e), [], false)
+    send.lia(String(e.message || e), false)
     send.lia("LIA: stop")
   })
 "LIA: wait"
@@ -387,7 +387,7 @@ editor within a LiaScript classroom.
 Import this template via one of the following lines (pinned version / latest):
 
 ```markdown
-import: https://raw.githubusercontent.com/LiaTemplates/drawio/0.0.1/README.md
+import: https://raw.githubusercontent.com/LiaTemplates/drawio/0.0.2/README.md
 
 import: https://raw.githubusercontent.com/LiaTemplates/drawio/master/README.md
 ```
@@ -567,7 +567,7 @@ LiaDrawio.source("@'1")
     send.lia("LIA: stop")
   })
   .catch((e) => {
-    send.lia(String(e.message || e), [], false)
+    send.lia(String(e.message || e), false)
     send.lia("LIA: stop")
   })
 "LIA: wait"
